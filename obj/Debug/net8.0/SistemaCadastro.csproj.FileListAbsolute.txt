@@ -1,0 +1,14 @@
+C:\Windows\System32\SistemaCadastro\bin\Debug\net8.0\SistemaCadastro.exe
+C:\Windows\System32\SistemaCadastro\bin\Debug\net8.0\SistemaCadastro.deps.json
+C:\Windows\System32\SistemaCadastro\bin\Debug\net8.0\SistemaCadastro.runtimeconfig.json
+C:\Windows\System32\SistemaCadastro\bin\Debug\net8.0\SistemaCadastro.dll
+C:\Windows\System32\SistemaCadastro\bin\Debug\net8.0\SistemaCadastro.pdb
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\SistemaCadastro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\SistemaCadastro.AssemblyInfoInputs.cache
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\SistemaCadastro.AssemblyInfo.cs
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\SistemaCadastro.csproj.CoreCompileInputs.cache
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\SistemaCadastro.dll
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\refint\SistemaCadastro.dll
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\SistemaCadastro.pdb
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\SistemaCadastro.genruntimeconfig.cache
+C:\Windows\System32\SistemaCadastro\obj\Debug\net8.0\ref\SistemaCadastro.dll
